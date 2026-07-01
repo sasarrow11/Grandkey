@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luxury Flats - GrandKey</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<!-- ============================================
+     HEADER & NAVIGATION
+     ============================================ -->
+
+<header>
+  <nav class="navbar">
+    <a href="../index.html" class="logo">GRANDKEY PROPERTIES</a>
+    <ul>
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="flats.html" class="active">Flats</a></li>
+      <li><a href="villas.html">Villas</a></li>
+      <li><a href="new-launches.html">New Launches</a></li>
+      <li><a href="booking.html">Booking</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- ============================================
+     HERO SECTION
+     ============================================ -->
+
+<section class="page-hero">
+  <img src="../assets/images/UWLh1KJgRsHB.jpg" alt="Luxury Flats" class="page-hero-img">
+  <div class="page-hero-overlay"></div>
+  <div class="page-hero-content">
+    <h1>Luxury Flats</h1>
+    <p>Premium apartments in the most sought-after locations</p>
+  </div>
+</section>
+
+<!-- ============================================
+     PROPERTIES SECTION
+     ============================================ -->
+
+<section>
+  <div class="container">
+    <h2 class="section-title">Our Flat Collection</h2>
+    <p class="section-subtitle">Discover our exclusive selection of luxury apartments</p>
+
+    <div class="properties-grid">
+      <!-- Property 1 -->
+      <div class="property-card" data-category="3bed">
+        <div class="property-image-container">
+          <img src="https://static01.nyt.com/images/2019/04/21/realestate/17IHH-HONGKONG-slide-VCO9/17IHH-HONGKONG-slide-VCO9-superJumbo.jpg?quality=75&auto=webp&disable=upscale" alt="Modern Penthouse" class="property-image">
+          <label class="img-edit-overlay" title="Change Image">
+            <input type="file" accept="image/*" class="img-file-input" onchange="handleImageChange(this)">
+            <span class="img-edit-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+              </svg>
+              Change Photo
+            </span>
+          </label>
+        </div>
+        <div class="property-content">
+          <h3 class="property-title">Modern Penthouse</h3>
+          <p class="property-location">Downtown - Premium Tower</p>
+          <p class="property-description">Stunning penthouse with floor-to-ceiling windows, private terrace, and smart home automation.</p>
+          <div class="property-price">$1,200,000</div>
+          <div class="property-features">
+            <div class="feature">
+              <div class="feature-value">3</div>
+              <div class="feature-label">Bedrooms</div>
+            </div>
+            <div class="feature">
+              <div class="feature-value">3</div>
+              <div class="feature-label">Bathrooms</div>
+            </div>
+            <div class="feature">
+              <div class="feature-value">3,200</div>
+              <div class="feature-label">Sq Ft</div>
+            </div>
+          </div>
+          <div class="property-card-actions">
+            <button class="view-details-btn">View Details</button>
+            <a href="contact.html" class="contact-btn">Contact Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Property 2 -->
+      <div class="property-card" data-category="2bed">
+        <div class="property-image-container">
+          <img src="https://www.decorilla.com/online-decorating/wp-content/uploads/2023/08/Contemporary-small-studio-design-scaled.jpeg" alt="Contemporary Apartment" class="property-image">
+          <label class="img-edit-overlay" title="Change Image">
+            <input type="file" accept="image/*" class="img-file-input" onchange="handleImageChange(this)">
+            <span class="img-edit-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+              </svg>
+              Change Photo
+            </span>
+          </label>
+        </div>
+        <div class="property-content">
+          <h3 class="property-title">Contemporary Apartment</h3>
+          <p class="property-location"> Midtown - Riverside Complex</p>
+          <p class="property-description">Elegant 2-bedroom apartment with modern finishes, open-plan living, and city views.</p>
+          <div class="property-price">$650,000</div>
+          <div class="property-features">
+            <div class="feature">
+              <div class="feature-value">2</div>
+              <div class="feature-label">Bedrooms</div>
+            </div>
+            <div class="feature">
+              <div class="feature-value">2</div>
+              <div class="feature-label">Bathrooms</div>
+            </div>
+            <div class="feature">
+              <div class="feature-value">1,800</div>
+              <div class="feature-label">Sq Ft</div>
+            </div>
+          </div>
+          <div class="property-card-actions">
+            <button class="view-details-btn">View Details</button>
+            <a href="contact.html" class="contact-btn">Contact Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Property 3 -->
+      <div class="property-card" data-category="1bed">
+        <div class="property-image-container">
+          <img src="https://assets.architecturaldigest.in/photos/600838b064356272514af83a/16:9/w_2560%2Cc_limit/bkc-home-featured-image-1366x768.jpg" alt="Luxury 1BHK" class="property-image">
+          <label class="img-edit-overlay" title="Change Image">
+            <input type="file" accept="image/*" class="img-file-input" onchange="handleImageChange(this)">
+            <span class="img-edit-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+              </svg>
+              Change Photo
+            </span>
+          </label>
+        </div>
+        <div class="property-content">
+          <h3 class="property-title">Luxury 1BHK Apartment</h3>
+          <p class="property-location"> Central Business District</p>
+          <p class="property-description">Sophisticated 1-bedroom apartment perfect for young professionals with premium finishes.</p>
+          <div class="property-price">$520,000</div>
+          <div class="property-features">
+            <div class="feature">
+              <div class="feature-value">1</div>
+              <div class="feature-label">Bedroom</div>
+            </div>
+            <div class="feature">
+              <div class="feature-value">1</div>
+              <div class="feature-label">Bathroom</div>
+            </div>
+            <div class="feature">
+              <div class="feature-value">1,100</div>
+              <div class="feature-label">Sq Ft</div>
+            </div>
+          </div>
+          <div class="property-card-actions">
+            <button class="view-details-btn">View Details</button>
+            <a href="contact.html" class="contact-btn">Contact Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Property 4 -->
+      <div class="property-card" data-category="3bed">
+        <div class="property-image-container">
+          <img src="https://www.idbook.in/image/cache/catalog/BUILDING-PLAN/BP6321/BP632102-1150x719.jpg" alt="Spacious 3BHK" class="property-image">
+          <label class="img-edit-overlay" title="Change Image">
+            <input type="file" accept="image/*" class="img-file-input" onchange="handleImageChange(this)">
+            <span class="img-edit-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+              </svg>
+              Change Photo
+            </span>
+          </label>
+        </div>
+        <div class="property-content">
+          <h3 class="property-title">Spacious 3BHK Apartment</h3>
+          <p class="property-location"> Premium Enclave - North Wing</p>
+          <p class="property-description">Spacious 3-bedroom apartment with dedicated study, balcony, and premium community amenities.</p>
+          <div class="property-price">$950,000</div>
+          <div class="property-features">
+            <div class="feature">
+              <div class="feature-value">3</div>
+              <div class="feature-label">Bedrooms</div>
+            </div>
+            <div class="feature">
+              <div class="feature-value">2</div>
+              <div class="feature-label">Bathrooms</div>
+            </div>
+            <div class="feature">
+              <div class="feature-value">2,400</div>
+              <div class="feature-label">Sq Ft</div>
+            </div>
+          </div>
+          <div class="property-card-actions">
+            <button class="view-details-btn">View Details</button>
+            <a href="contact.html" class="contact-btn">Contact Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Property 5 -->
+      <div class="property-card" data-category="2bed">
+        <div class="property-image-container">
+          <img src="https://cf.bstatic.com/xdata/images/hotel/max500/775087480.jpg?k=ba7976cbf34761e32e009d241a7cb2830776faaa69cdf050b286eb8ec0c4b365&o=&hp=1" alt="Executive Apartment" class="property-image">
+          <label class="img-edit-overlay" title="Change Image">
+            <input type="file" accept="image/*" class="img-file-input" onchange="handleImageChange(this)">
+            <span class="img-edit-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+              </svg>
+              Change Photo
+            </span>
+          </label>
+        </div>
+        <div class="property-content">
+          <h3 class="property-title">Executive Apartment</h3>
+          <p class="property-location"> Business District - Marina View</p>
+          <p class="property-description">Executive 2-bedroom apartment with premium finishes, concierge service, and marina views.</p>
+          <div class="property-price">$780,000</div>
+          <div class="property-features">
+            <div class="feature">
+              <div class="feature-value">2</div>
+              <div class="feature-label">Bedrooms</div>
+            </div>
+            <div class="feature">
+              <div class="feature-value">2</div>
+              <div class="feature-label">Bathrooms</div>
+            </div>
+            <div class="feature">
+              <div class="feature-value">2,100</div>
+              <div class="feature-label">Sq Ft</div>
+            </div>
+          </div>
+          <div class="property-card-actions">
+            <button class="view-details-btn">View Details</button>
+            <a href="contact.html" class="contact-btn">Contact Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Property 6 -->
+      <div class="property-card" data-category="studio">
+        <div class="property-image-container">
+          <img src="https://images.pexels.com/photos/36025790/pexels-photo-36025790/free-photo-of-modern-studio-apartment-with-green-accent-wall.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500" alt="Modern Studio" class="property-image">
+          <label class="img-edit-overlay" title="Change Image">
+            <input type="file" accept="image/*" class="img-file-input" onchange="handleImageChange(this)">
+            <span class="img-edit-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+              </svg>
+              Change Photo
+            </span>
+          </label>
+        </div>
+        <div class="property-content">
+          <h3 class="property-title">Modern Studio</h3>
+          <p class="property-location"> Central - Tech Hub</p>
+          <p class="property-description">Compact yet luxurious studio with smart storage, modern appliances, and city access.</p>
+          <div class="property-price">$380,000</div>
+          <div class="property-features">
+            <div class="feature">
+              <div class="feature-value">1</div>
+              <div class="feature-label">Studio</div>
+            </div>
+            <div class="feature">
+              <div class="feature-value">1</div>
+              <div class="feature-label">Bathroom</div>
+            </div>
+            <div class="feature">
+              <div class="feature-value">900</div>
+              <div class="feature-label">Sq Ft</div>
+            </div>
+          </div>
+          <div class="property-card-actions">
+            <button class="view-details-btn">View Details</button>
+            <a href="contact.html" class="contact-btn">Contact Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Property 7 -->
+      <div class="property-card" data-category="2bed">
+        <div class="property-image-container">
+          <img src="https://www.chennaiproperties.com/blogimg/238/Altis-Palacio-Court.png" alt="Luxury Residence" class="property-image">
+          <label class="img-edit-overlay" title="Change Image">
+            <input type="file" accept="image/*" class="img-file-input" onchange="handleImageChange(this)">
+            <span class="img-edit-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+              </svg>
+              Change Photo
+            </span>
+          </label>
+        </div>
+        <div class="property-content">
+          <h3 class="property-title">Luxury Residence</h3>
+          <p class="property-location"> Waterfront - Marina District</p>
+          <p class="property-description">Sophisticated 2-bedroom apartment with waterfront views, private balcony, and premium finishes.</p>
+          <div class="property-price">$750,000</div>
+          <div class="property-features">
+            <div class="feature">
+              <div class="feature-value">2</div>
+              <div class="feature-label">Bedrooms</div>
+            </div>
+            <div class="feature">
+              <div class="feature-value">2</div>
+              <div class="feature-label">Bathrooms</div>
+            </div>
+            <div class="feature">
+              <div class="feature-value">2,000</div>
+              <div class="feature-label">Sq Ft</div>
+            </div>
+          </div>
+          <div class="property-card-actions">
+            <button class="view-details-btn">View Details</button>
+            <a href="contact.html" class="contact-btn">Contact Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Property 8 -->
+      <div class="property-card" data-category="3bed">
+        <div class="property-image-container">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzoxaA05rtDIXIF5bPx_2nvG0nWUE6aHqsNiFwUQ9aWBoX3egjQ1rqU0c&s=10" alt="Grand Penthouse" class="property-image">
+          <label class="img-edit-overlay" title="Change Image">
+            <input type="file" accept="image/*" class="img-file-input" onchange="handleImageChange(this)">
+            <span class="img-edit-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+              </svg>
+              Change Photo
+            </span>
+          </label>
+        </div>
+        <div class="property-content">
+          <h3 class="property-title">Grand Penthouse</h3>
+          <p class="property-location"> Skyline - Premium Tower</p>
+          <p class="property-description">Spectacular penthouse with rooftop terrace, infinity pool, and 360-degree city views.</p>
+          <div class="property-price">$1,550,000</div>
+          <div class="property-features">
+            <div class="feature">
+              <div class="feature-value">3</div>
+              <div class="feature-label">Bedrooms</div>
+            </div>
+            <div class="feature">
+              <div class="feature-value">3</div>
+              <div class="feature-label">Bathrooms</div>
+            </div>
+            <div class="feature">
+              <div class="feature-value">3,500</div>
+              <div class="feature-label">Sq Ft</div>
+            </div>
+          </div>
+          <div class="property-card-actions">
+            <button class="view-details-btn">View Details</button>
+            <a href="contact.html" class="contact-btn">Contact Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     CALL TO ACTION
+     ============================================ -->
+
+<section style="background: linear-gradient(135deg, #0F1419 0%, #3D3B54 100%); color: white; text-align: center;">
+  <h2 class="section-title" style="color: white; margin-bottom: 1rem;">Ready to Find Your Perfect Apartment?</h2>
+  <p class="section-subtitle" style="color: rgba(255, 255, 255, 0.9); margin-bottom: 2rem;">Let our experts help you find the ideal home</p>
+  <a href="booking.html" class="cta-button">Schedule a Viewing</a>
+</section>
+
+<!-- ============================================
+     FOOTER
+     ============================================ -->
+
+<footer>
+  <div class="footer-content">
+    <div class="footer-section">
+      <h3>About GrandKey</h3>
+      <p>We are committed to providing the finest real estate services and helping you find your dream property.</p>
+
+      <div class="footer-social">
+        <a href="#" class="footer-social-link" aria-label="Facebook">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+        <a href="#" class="footer-social-link" aria-label="Instagram">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+        <a href="#" class="footer-social-link" aria-label="Twitter/X">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+        <a href="#" class="footer-social-link" aria-label="YouTube">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.54C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="white"/></svg>
+        </a>
+        <a href="#" class="footer-social-link" aria-label="LinkedIn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-section">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="booking.html">Booking</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h3>Properties</h3>
+      <ul>
+        <li><a href="flats.html">Flats</a></li>
+        <li><a href="villas.html">Villas</a></li>
+        <li><a href="new-launches.html">New Launches</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h3>Contact Info</h3>
+      <p>Email: info@luxeproperties.com</p>
+      <p>Phone: +91 98765 43210</p>
+      <p>Address: 123 Luxury Lane, Premium City, Chennai</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2026 GrandKey. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="../assets/data/price-reasoning.js"></script>
+<script src="../assets/js/script.js"></script>
+</body>
+</html>

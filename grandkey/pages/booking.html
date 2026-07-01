@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Booking - GrandKey</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<header>
+  <nav class="navbar">
+    <a href="../index.html" class="logo">GRANDKEY PROPERTIES</a>
+    <ul>
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="flats.html">Flats</a></li>
+      <li><a href="villas.html">Villas</a></li>
+      <li><a href="new-launches.html">New Launches</a></li>
+      <li><a href="booking.html" class="active">Booking</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <img src="https://media.istockphoto.com/id/1452772009/vector/book-now-button-with-cursor-pointer-click-vector-web-button.jpg?s=612x612&w=0&k=20&c=VNgrmxMVFaQjRzKYihiZKXqHUanMukhU1XryEex-Za8=" alt="Booking" class="page-hero-img">
+  <div class="page-hero-overlay"></div>
+  <div class="page-hero-content">
+    <h1>Schedule Your Viewing</h1>
+    <p>Book a private tour of your dream property</p>
+  </div>
+</section>
+
+<!-- BOOKING FORM -->
+<section style="background: var(--light-cream); padding: 3rem 1rem;">
+  <div class="booking-wrapper">
+    <div class="booking-form-card">
+      <h2>Property Viewing Booking</h2>
+      <p class="form-subtitle">Fill in your details below and we'll confirm your slot within 24 hours.</p>
+
+      <form onsubmit="handleBookingSubmit(event)">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Full Name *</label>
+            <input type="text" id="name" name="name" placeholder="John Smith" required>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number *</label>
+            <input type="tel" name="phone" placeholder="Phone Number *" maxlength="10" minlength="10" pattern="[0-9]{10}" inputmode="numeric" oninput="this.value=this.value.replace(/[^0-9]/g,'')" required>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" class="form-control" placeholder="you@email.com" pattern="[a-zA-Z0-9._%+\-]+@[a-zA-Z0-9.\-]+\.(?:com|net|org|in|io|edu|gov|info|biz)$" onkeydown="var v=this.value;if(/^[a-zA-Z0-9._%+\-]+@[a-zA-Z0-9.\-]+\.(?:com|net|org|in|io|edu|gov|info|biz)$/.test(v) && event.key.length===1 && !event.ctrlKey && !event.metaKey){event.preventDefault();this.setCustomValidity('No extra characters after .com');this.reportValidity();}else{this.setCustomValidity('');}" autocomplete="email" required>
+          </div>
+          <div class="form-group">
+            <label for="propertyType">Property Type *</label>
+            <select id="propertyType" name="propertyType" required>
+              <option value="">Select type</option>
+              <option value="flat">Flat / Apartment</option>
+              <option value="villa">Villa</option>
+              <option value="new-launch">New Launch</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="visitDate">Preferred Date *</label>
+            <input type="date" id="visitDate" name="visitDate">
+          </div>
+          
+          <div class="form-row">
+          <div class="form-group">
+            <label for="budget">Budget Range</label>
+            <select id="budget" name="budget">
+              <option value="">Select budget</option>
+              <option value="below-500k">Below $500,000</option>
+              <option value="500k-1m">$500K – $1M</option>
+              <option value="1m-2m">$1M – $2M</option>
+              <option value="2m-5m">$2M – $5M</option>
+              <option value="above-5m">Above $5M</option>
+            </select>
+          </div>
+        
+        </div>
+          
+        </div>
+
+        
+
+        <div class="form-group">
+          <label for="requirements">Special Requirements</label>
+          <textarea id="requirements" name="requirements" placeholder="Any specific features or requirements you're looking for..."></textarea>
+        </div>
+
+        <div class="form-check">
+          <input type="checkbox" id="terms" name="terms" required>
+          <label for="terms">I agree to the terms and conditions</label>
+        </div>
+
+        <button type="submit" class="form-submit">Confirm Booking</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING PROCESS -->
+<section style="background: #fff; padding: 4rem 2rem; text-align: center;">
+  <h2 class="section-title">Our Booking Process</h2>
+  <p class="section-subtitle">Simple and transparent steps to schedule your viewing</p>
+  <div class="process-steps">
+    <div class="process-step">
+      <div class="process-step-num">1</div>
+      <h3>Fill Form</h3>
+      <p>Complete the booking form with your details and preferences.</p>
+    </div>
+    <div class="process-step">
+      <div class="process-step-num">2</div>
+      <h3>Confirmation</h3>
+      <p>We'll confirm your booking via email and phone within 24 hours.</p>
+    </div>
+    <div class="process-step">
+      <div class="process-step-num">3</div>
+      <h3>Viewing</h3>
+      <p>Enjoy a private tour with our expert property consultant.</p>
+    </div>
+    <div class="process-step">
+      <div class="process-step-num">4</div>
+      <h3>Follow-up</h3>
+      <p>We'll discuss your feedback and next steps in detail.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section style="background: var(--light-cream); padding: 4rem 2rem;">
+  <h2 class="section-title">Frequently Asked Questions</h2>
+  <p class="section-subtitle">Common questions about property viewings and bookings</p>
+  <div class="faq-list">
+    <div class="faq-item">
+      <h3>Can I reschedule my viewing?</h3>
+      <p>Yes, you can reschedule up to 24 hours before the scheduled time by contacting our office.</p>
+    </div>
+    <div class="faq-item">
+      <h3>How long does a viewing typically take?</h3>
+      <p>Viewings usually take 45 minutes to 1 hour depending on the property size and your questions.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Do I need to bring any documents?</h3>
+      <p>For initial viewings, no documents are required. For serious inquiries, we may request proof of funds.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Is there a charge for viewing?</h3>
+      <p>No, property viewings are completely free with no charges or obligations.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Can I view multiple properties in one day?</h3>
+      <p>Absolutely. We can arrange back-to-back viewings — mention this in the requirements section.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section style="background: linear-gradient(135deg, #0F1419 0%, #3D3B54 100%); color: white; text-align: center; padding: 4rem 2rem;">
+  <h2 class="section-title" style="color: white;">Need More Information?</h2>
+  <p class="section-subtitle" style="color: rgba(255,255,255,0.9);">Contact our team for personalized assistance</p>
+  <a href="contact.html" class="cta-button">Contact Us</a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-content">
+    <div class="footer-section">
+      <h3>About GrandKey</h3>
+      <p>We are committed to providing the finest real estate services and helping you find your dream property.</p>
+
+      <div class="footer-social">
+        <a href="#" class="footer-social-link" aria-label="Facebook">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+        <a href="#" class="footer-social-link" aria-label="Instagram">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+        <a href="#" class="footer-social-link" aria-label="Twitter/X">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+        <a href="#" class="footer-social-link" aria-label="YouTube">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.54C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="white"/></svg>
+        </a>
+        <a href="#" class="footer-social-link" aria-label="LinkedIn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-section">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="booking.html">Booking</a></li>
+      </ul>
+    </div>
+    <div class="footer-section">
+      <h3>Properties</h3>
+      <ul>
+        <li><a href="flats.html">Flats</a></li>
+        <li><a href="villas.html">Villas</a></li>
+        <li><a href="new-launches.html">New Launches</a></li>
+      </ul>
+    </div>
+    <div class="footer-section">
+      <h3>Contact Info</h3>
+      <p>Email: info@luxeproperties.com</p>
+      <p>Phone: +91 98765 43210</p>
+      <p>Address: 123 Luxury Lane, Premium City, Chennai</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 GrandKey. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="../assets/data/price-reasoning.js"></script>
+<script src="../assets/js/script.js"></script>
+</body>
+</html>

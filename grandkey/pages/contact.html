@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - GrandKey</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<header>
+  <nav class="navbar">
+    <a href="../index.html" class="logo">GRANDKEY PROPERTIES</a>
+    <ul>
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="flats.html">Flats</a></li>
+      <li><a href="villas.html">Villas</a></li>
+      <li><a href="new-launches.html">New Launches</a></li>
+      <li><a href="booking.html">Booking</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <img src="https://img.magnific.com/free-photo/hot-line-contact-us-call-center-search-interface_53876-124009.jpg?semt=ais_hybrid&w=740&q=80" alt="Contact Us" class="page-hero-img">
+  <div class="page-hero-overlay"></div>
+  <div class="page-hero-content">
+    <h1>Contact Us</h1>
+    <p>Get in touch with our expert team</p>
+  </div>
+</section>
+
+<!-- CONTACT GRID -->
+<section style="background: var(--light-cream); padding: 3rem 2rem;">
+  <div class="contact-page-grid">
+
+    <!-- LEFT: Info Panel -->
+    <div class="contact-info-panel">
+      <h2>Get in Touch</h2>
+      <p class="panel-sub">We're here to help. Reach out anytime and our team will respond promptly.</p>
+
+      <div class="contact-detail">
+        <div class="contact-detail-icon">📍</div>
+        <div class="contact-detail-text">
+          <h4>Headquarters</h4>
+          <p>123 Luxury Lane,<br>Premium City, Chennai </p>
+        </div>
+      </div>
+
+      <div class="contact-detail">
+        <div class="contact-detail-icon">📞</div>
+        <div class="contact-detail-text">
+          <h4>Phone</h4>
+          <a >+91 98765 43210</a><br>
+        
+        </div>
+      </div>
+
+      <div class="contact-detail">
+        <div class="contact-detail-icon">✉️</div>
+        <div class="contact-detail-text">
+          <h4>Email</h4>
+          <a href="mailto:info@luxeproperties.com">info@luxeproperties.com</a><br>
+        </div>
+      </div>
+
+      <div class="contact-detail">
+        <div class="contact-detail-icon">🕐</div>
+        <div class="contact-detail-text">
+          <h4>Business Hours</h4>
+          <p>Mon – Fri: 9:00 AM – 6:00 PM<br>
+          Saturday: 10:00 AM – 4:00 PM<br>
+        </p>
+        </div>
+      </div>
+
+      <div class="contact-detail">
+        
+        <div class="contact-detail-text">
+         
+         
+          
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT: Form Panel -->
+    <div class="contact-form-panel">
+      <h2>Send us a Message</h2>
+      <p class="panel-sub">We'll get back to you as soon as possible. All fields marked * are required.</p>
+
+      <form onsubmit="handleContactSubmit(event)">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Full Name *</label>
+            <input type="text" id="name" name="name" placeholder="John Smith" required>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number *</label>
+            <input type="tel" name="phone" placeholder="Phone Number *" maxlength="10" minlength="10" pattern="[0-9]{10}" inputmode="numeric" oninput="this.value=this.value.replace(/[^0-9]/g,'')" required>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" class="form-control" placeholder="you@email.com" pattern="[a-zA-Z0-9._%+\-]+@[a-zA-Z0-9.\-]+\.(?:com|net|org|in|io|edu|gov|info|biz)$" onkeydown="var v=this.value;if(/^[a-zA-Z0-9._%+\-]+@[a-zA-Z0-9.\-]+\.(?:com|net|org|in|io|edu|gov|info|biz)$/.test(v) && event.key.length===1 && !event.ctrlKey && !event.metaKey){event.preventDefault();this.setCustomValidity('No extra characters after .com');this.reportValidity();}else{this.setCustomValidity('');}" autocomplete="email" required>
+
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject *</label>
+            <input type="text" id="subject" name="subject" placeholder="How can we help?" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="propertyType">Interested In</label>
+          <select id="propertyType" name="propertyType">
+            <option value="">Select property type</option>
+            <option value="flats">Flats</option>
+            <option value="villas">Villas</option>
+            <option value="new-launches">New Launches</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message *</label>
+          <textarea id="message" name="message" placeholder="Tell us more about your property needs..." required></textarea>
+        </div>
+
+        <button type="submit" class="form-submit">Send Message</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CONTACT US -->
+<section style="background: #fff; padding: 4rem 2rem; text-align: center;">
+  <h2 class="section-title">Why Contact Us?</h2>
+  <p class="section-subtitle">We're here to help you with all your real estate needs</p>
+  <div class="services-grid" style="margin-top: 2.5rem;">
+    <div class="service-item">
+    
+      <h3>Expert Advice</h3>
+      <p>Get guidance on property selection, investment strategies, and market trends.</p>
+    </div>
+    <div class="service-item">
+
+      <h3>Property Inquiries</h3>
+      <p>Questions about a specific property? We'll arrange virtual or in-person tours.</p>
+    </div>
+    <div class="service-item">
+      
+      <h3>Booking & Viewings</h3>
+      <p>We'll coordinate convenient viewing times that work with your schedule.</p>
+    </div>
+    <div class="service-item">
+  
+      <h3>Investment Consultation</h3>
+      <p>Discuss your goals and find the perfect property for your portfolio.</p>
+    </div>
+    <div class="service-item">
+      
+      <h3>Selling Your Property</h3>
+      <p>Comprehensive selling services to help you achieve best market value.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section style="background: linear-gradient(135deg, #0F1419 0%, #3D3B54 100%); color: white; text-align: center; padding: 4rem 2rem;">
+  <h2 class="section-title" style="color: white; margin-bottom: 1rem;">Ready to Find Your Perfect Property?</h2>
+  <p class="section-subtitle" style="color: rgba(255,255,255,0.9); margin-bottom: 2rem;">Browse our listings or schedule a viewing today</p>
+  <a href="flats.html" class="cta-button">Browse Properties</a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-content">
+    <div class="footer-section">
+      <h3>About GrandKey</h3>
+      <p>We are committed to providing the finest real estate services and helping you find your dream property.</p>
+
+      <div class="footer-social">
+        <a href="#" class="footer-social-link" aria-label="Facebook">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+        <a href="#" class="footer-social-link" aria-label="Instagram">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+        <a href="#" class="footer-social-link" aria-label="Twitter/X">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+        <a href="#" class="footer-social-link" aria-label="YouTube">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.54C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="white"/></svg>
+        </a>
+        <a href="#" class="footer-social-link" aria-label="LinkedIn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-section">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="booking.html">Booking</a></li>
+      </ul>
+    </div>
+    <div class="footer-section">
+      <h3>Properties</h3>
+      <ul>
+        <li><a href="flats.html">Flats</a></li>
+        <li><a href="villas.html">Villas</a></li>
+        <li><a href="new-launches.html">New Launches</a></li>
+      </ul>
+    </div>
+    <div class="footer-section">
+      <h3>Contact Info</h3>
+      <p>Email: info@luxeproperties.com</p>
+      <p>Phone: +91 98765 43210</p>
+      <p>Address: 123 Luxury Lane, Premium City, Chennai</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 GrandKey. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="../assets/data/price-reasoning.js"></script>
+<script src="../assets/js/script.js"></script>
+</body>
+</html>
